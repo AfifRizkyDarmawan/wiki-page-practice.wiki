@@ -5,7 +5,7 @@ Hello everyone, my name is Afif. Welcome to my technical writing portfolio.
 The purpose of this repo is for showing my samples of work which includes infographic, diagram, and examples of documentation.
 
 # Table of Contents
-[Custom Server on Battlefield 1: A Quick Start Guide](https://ard186.home.blog/2023/07/24/how-to-find-server-with-filter-server-feature-in-battlefield-1/)
+[Custom Server on Battlefield 1: A Quick Start Guide](https://github.com/AfifRizkyDarmawan/wiki-page-practice/wiki/Custom-Server-on-Battlefield-1:-A-Quick-Start-Guide)
 
 
 
