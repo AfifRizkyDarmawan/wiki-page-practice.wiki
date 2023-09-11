@@ -1,6 +1,7 @@
 # Purpose of this Repo
 
 Hello everyone, my name is Afif. Welcome to my technical writing portfolio.
+
 The purpose of this repo is for showing my samples of work which includes infographic, diagram, and examples of documentation.
 
 # Table of Contents
